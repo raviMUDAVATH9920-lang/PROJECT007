@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rev-like Voice (Gemini Live)</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>Rev-like Voice</h1>
+        <p>Gemini Live • Server-to-Server • Demo</p>
+      </header>
+
+      <main>
+        <div class="controls">
+          <button id="btnConnect">Connect</button>
+          <button id="btnStart">Start Mic</button>
+          <button id="btnStop" disabled>Stop Mic</button>
+          <button id="btnInterrupt" disabled>Interrupt</button>
+        </div>
+
+        <div class="status">
+          <div>WS: <span id="wsState">disconnected</span></div>
+          <div>Mic: <span id="micState">off</span></div>
+          <div>Language hint (optional): <input id="lang" placeholder="en, hi, etc" /></div>
+          <div>
+            <input id="textInput" placeholder="Type a question and press Enter" />
+          </div>
+        </div>
+
+        <div class="log" id="log"></div>
+      </main>
+
+      <footer>
+        <small>Built for the Revolt Motors voice interface replication test.</small>
+      </footer>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
